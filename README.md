@@ -91,3 +91,16 @@ npm --prefix backend run build
 ## License
 
 MIT，见 [LICENSE](LICENSE)。
+
+## 🔗 关联项目（千界花园）
+
+| 项目 | 关系 |
+|---|---|
+| [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
+| [garden-registry](https://github.com/yimeng2026/garden-registry) | 运营登记 |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+---
+
+**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
