@@ -104,3 +104,5 @@ MIT，见 [LICENSE](LICENSE)。
 ---
 
 **跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+
+| [bloom-scores](https://github.com/yimeng2026/bloom-scores) | 十四套件乐谱发布仓（与 score-universal-ir 来源闭环） |
