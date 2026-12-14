@@ -1,5 +1,10 @@
 # 千界花园 · Kimi 专用无界面研究工程
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `TypeScript` · 最近推送 2026-12-12 · 382 次提交 · **工程枢纽与生态**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 千界花园是一套由 Kimi 驱动的研究与工程控制系统：Next 研究 API + Express 编排后端 + 同一 Kimi 集群执行层。页面、Vite 前端和 Electron 已移除，研究对象、群组、任务、工作流、知识库、验证与审计能力保留。
 
 **完整手册：[Kimi 专用无界面研究使用手册](docs/KIMI_HEADLESS_RESEARCH_GUIDE.md)**
