@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@prisma/adapter-libsql": "^7.8.0",
-    "@prisma/client": "^7.8.0",
+    "@prisma/client": "^7.10.1",
     "duck-duck-scrape": "^2.2.7",
     "next": "16.2.9",
     "prisma": "^7.8.0",
