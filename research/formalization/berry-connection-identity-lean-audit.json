@@ -1,50 +1,50 @@
-﻿{
-    "schemaVersion":  1,
-    "status":  "success",
-    "scope":  "Concrete 2D real Berry-connection identity gauge transformation; not a full-project proof",
-    "source":  {
-                   "repository":  "TOE-SYLVA-pull",
-                   "root":  "D:\\kimi-workspace\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization",
-                   "commit":  "06cb70e503f60bd0c4a5bcadd4e9a0e837fcd01b",
-                   "originalFile":  "BerryConnection.lean",
-                   "originalSha256":  "2e0066e9063e3639ba16ce6105aaf965685e54a7a7c12f6ebef55ae6c5fc0ee8",
-                   "proofFile":  "research/formalization/BerryConnectionGaugeIdentity.lean",
-                   "proofSha256":  "d98a8e5e835f0de0438f15a5390d2396e3e05f4ba18adff1fcd01deebc18da26",
-                   "patchFile":  "research/formalization/berry-connection-gauge-identity.patch",
-                   "patchSha256":  "db48059861fe07bfa0f1e39f93f475969a0056463e80db99cb243e0a639ccaea",
-                   "leanVersion":  "4.29.0 / 98dc76e3c0a9b856c9b98726b713fb04fab16740"
-               },
-    "build":  {
-                  "stages":  {
-                                 "bloch":  0,
-                                 "originalConnection":  0,
-                                 "proof":  0,
-                                 "standaloneAudit":  0,
-                                 "patched":  0,
-                                 "patchedAudit":  0
-                             },
-                  "standaloneOutputSha256":  "af2604725ea61ae936ea4ea5c7fcdd5997e63a62ace21e219d529292e27b16e0",
-                  "patchedOutputSha256":  "6501b3744443a634be13e38a94d3a50d1eb3ec5aae6edb3bc54dcd45a4636f20",
-                  "warningsPreserved":  true
-              },
-    "axiomAudit":  {
-                       "standalone":  "\u0027BerryConnection.BerryConnection_GaugeTransformationIdentity_concrete\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]",
-                       "patched":  "\u0027BerryConnection.BerryConnection_GaugeTransformationIdentity\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]",
-                       "separateEnvironments":  true
-                   },
-    "validation":  {
-                       "patchSynchronized":  true,
-                       "patchApplicationMatchesGenerated":  true,
-                       "forbiddenPlaceholderOrNewAxiom":  false,
-                       "externalSourceModified":  false,
-                       "fullProjectBuilt":  false,
-                       "physicalSemanticProof":  false
-                   },
-    "boundaries":  [
-                       "The theorem is narrowed to real 2D connection components and proves the identity transformation only.",
-                       "The original BerryConnection_GaugeTransformationLaw axiom is not used or cleared.",
-                       "Other placeholders and warnings in BerryConnection.lean remain visible.",
-                       "Standalone and patched audits run in separate dependency environments to avoid duplicate helper declarations.",
-                       "The external TOE-SYLVA source tree is only read; all patched sources and build products stay in OutputDirectory."
-                   ]
+{
+    "schemaVersion": 1,
+    "status": "success",
+    "scope": "Concrete 2D real Berry-connection identity gauge transformation; not a full-project proof",
+    "source": {
+        "repository": "TOE-SYLVA-pull",
+        "root": "D:\\kimi-workspace\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization",
+        "commit": "LOCAL-ONLY-NOT-PUBLIC: 06cb70e503f60bd0c4a5bcadd4e9a0e837fcd01b",
+        "originalFile": "BerryConnection.lean",
+        "originalSha256": "2e0066e9063e3639ba16ce6105aaf965685e54a7a7c12f6ebef55ae6c5fc0ee8",
+        "proofFile": "research/formalization/BerryConnectionGaugeIdentity.lean",
+        "proofSha256": "d98a8e5e835f0de0438f15a5390d2396e3e05f4ba18adff1fcd01deebc18da26",
+        "patchFile": "research/formalization/berry-connection-gauge-identity.patch",
+        "patchSha256": "db48059861fe07bfa0f1e39f93f475969a0056463e80db99cb243e0a639ccaea",
+        "leanVersion": "4.29.0 / 98dc76e3c0a9b856c9b98726b713fb04fab16740"
+    },
+    "build": {
+        "stages": {
+            "bloch": 0,
+            "originalConnection": 0,
+            "proof": 0,
+            "standaloneAudit": 0,
+            "patched": 0,
+            "patchedAudit": 0
+        },
+        "standaloneOutputSha256": "af2604725ea61ae936ea4ea5c7fcdd5997e63a62ace21e219d529292e27b16e0",
+        "patchedOutputSha256": "6501b3744443a634be13e38a94d3a50d1eb3ec5aae6edb3bc54dcd45a4636f20",
+        "warningsPreserved": true
+    },
+    "axiomAudit": {
+        "standalone": "'BerryConnection.BerryConnection_GaugeTransformationIdentity_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "patched": "'BerryConnection.BerryConnection_GaugeTransformationIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "separateEnvironments": true
+    },
+    "validation": {
+        "patchSynchronized": true,
+        "patchApplicationMatchesGenerated": true,
+        "forbiddenPlaceholderOrNewAxiom": false,
+        "externalSourceModified": false,
+        "fullProjectBuilt": false,
+        "physicalSemanticProof": false
+    },
+    "boundaries": [
+        "The theorem is narrowed to real 2D connection components and proves the identity transformation only.",
+        "The original BerryConnection_GaugeTransformationLaw axiom is not used or cleared.",
+        "Other placeholders and warnings in BerryConnection.lean remain visible.",
+        "Standalone and patched audits run in separate dependency environments to avoid duplicate helper declarations.",
+        "The external TOE-SYLVA source tree is only read; all patched sources and build products stay in OutputDirectory."
+    ]
 }

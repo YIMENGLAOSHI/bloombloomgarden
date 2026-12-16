@@ -1,155 +1,155 @@
-﻿{
-    "schemaVersion":  7,
-    "status":  "success",
-    "scope":  "Downstream integration of eleven patches and twenty targets; eight independent models are covered by a separate audit script",
-    "integrationOnly":  true,
-    "independentModelsReport":  "research/formalization/berry-independent-models-lean-audit.json",
-    "source":  {
-                   "repository":  "TOE-SYLVA-pull",
-                   "root":  "D:\\kimi-workspace\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization",
-                   "commit":  "06cb70e503f60bd0c4a5bcadd4e9a0e837fcd01b",
-                   "originalSha256":  {
-                                          "BerryConnection.lean":  "2e0066e9063e3639ba16ce6105aaf965685e54a7a7c12f6ebef55ae6c5fc0ee8",
-                                          "BerryCurvature.lean":  "de9bcbd15cecc346b2a9135b8b44cb21cc3db4422775506d08928b94a8f5958d",
-                                          "TOE_SYLVA_Solutions/BerryCurvature_GaugeInvariance.lean":  "902c7e400e061bbac6d9c2955b463ba6adca4b3e12bd98e3b117524432df62c8"
-                                      },
-                   "preparedConnectionSha256":  "1f8f1db13fe48008e2c573f59978a2bff8abe8236210a7897cfc436f9ebf9667",
-                   "phasePatchedConnectionSha256":  "3c153f865a30d55bec44c493764259eb8123f5c74483ad96b419f31c06c9ab28",
-                   "refinedConnectionSha256":  "f70ceaea81f412caf8b32ee4e7f521a77e1538e9e2d6355c2c83054c90c0a2ae",
-                   "exteriorPatchedConnectionSha256":  "a1434ad63dcabe9d8f46612eecca5e4e9a32e188658922b686a668d2d54ce257",
-                   "curvaturePatchedMainSha256":  "29b1e4c7caedc96a799d40ca7cbacb95b2de77cc2d32a0dd88faf620b8da4c6b",
-                   "preparedMainSha256":  "718222984706149232a79d89a0314d204c9718755c0c62524f7f5afad450b8ac",
-                   "prepared3DSha256":  "ac521197cdf7e618d0fb6c11f8dff7d6635218b355b252830acb788717273531",
-                   "l2ProofSha256":  "ffae590e93595c2c3426670cfb55715ca395f87bc9f18f6e7e6a503371ba0cd3",
-                   "instanceProofSha256":  "bf250e7beaf40c472fdaadc91c164ce99c1c544ffc326398a838e6e60f668a60",
-                   "phaseProofSha256":  "fd05ee211439b4c9da42185c29b09d246cf3b81591d2f9005ced34b4e811a5fd",
-                   "phaseStructureProofSha256":  "8a9fa4fdca1fe2bd840baf68c3fd71af18122744c73797f537d6fb9e97590fa7",
-                   "exteriorProofSha256":  "49dc2aac87d7b054167606708dd90efeccebf08287406f51ada53d0182bf81a5",
-                   "curvatureProofSha256":  "50d44bf6fabdcdd5e3159284e83d4c0d020c279979ff026c413e21b42a93a211",
-                   "phasePatchSha256":  "857c343b8e08d10379c289e1bd2f5649f9e35df35cc5cfca18f3bb8964c9ec5f",
-                   "phaseStructurePatchSha256":  "f26cc049e12a205b6a5228e0df4c22da94afacbe742e3a761c699ad2ac20e7cc",
-                   "exteriorPatchSha256":  "6bca91cfaf365de76558471e142401b3e4b099e7c59000596aeb9e21533d6c36",
-                   "curvaturePatchSha256":  "ad0296d9047570c88d557e1aefa047262bcd4a4e77f3723b29f8b9287959b403",
-                   "patches":  [
-                                   {
-                                       "patch":  "berry-connection-gauge-identity.patch",
-                                       "exitCode":  0,
-                                       "sha256":  "db48059861fe07bfa0f1e39f93f475969a0056463e80db99cb243e0a639ccaea"
-                                   },
-                                   {
-                                       "patch":  "berry-connection-gauge-composition.patch",
-                                       "exitCode":  0,
-                                       "sha256":  "ad26ae3efbf610a93651dcaff2e5b2453120ac687d9886b5c299dcd30ea0b64f"
-                                   },
-                                   {
-                                       "patch":  "berry-connection-gauge-law.patch",
-                                       "exitCode":  0,
-                                       "sha256":  "f399c3c7b2fb2fc9c033fde66b107012453a13975d1fa7ed9f8ebf604f9042c0"
-                                   },
-                                   {
-                                       "patch":  "berry-curvature-gauge-invariance.patch",
-                                       "exitCode":  0,
-                                       "sha256":  "74ec2425b8a5b5d01d5d6041a7d3a13ba9ff0b1a73dca82f5cf96aa97ad4aafb"
-                                   },
-                                   {
-                                       "patch":  "berry-curvature-gauge-invariance-3d.patch",
-                                       "exitCode":  0,
-                                       "sha256":  "4bab16a2570081b491bd13a580611a36108581d945a03a63dea985fd22afb237"
-                                   },
-                                   {
-                                       "patch":  "first-chern-invariance.patch",
-                                       "exitCode":  0,
-                                       "sha256":  "c8d5e00fae5bc6e47d646f8e457e1bcc91f5064960f393d3258387e8d6369499"
-                                   },
-                                   {
-                                       "patch":  "total-chern-number.patch",
-                                       "exitCode":  0,
-                                       "sha256":  "5714f8da7a83419933fbc32c9a8839dbfd32297c0d45316620524bfe05a2e20f"
-                                   }
-                               ],
-                   "leanVersion":  "4.29.0 / 98dc76e3c0a9b856c9b98726b713fb04fab16740"
-               },
-    "build":  {
-                  "stages":  {
-                                 "integrationPreparation":  0,
-                                 "phasePatchApplication":  0,
-                                 "phaseStructurePatchApplication":  0,
-                                 "exteriorPatchApplication":  0,
-                                 "curvaturePatchApplication":  0,
-                                 "bloch":  0,
-                                 "connection":  0,
-                                 "main":  0,
-                                 "threeD":  0,
-                                 "l2":  0,
-                                 "l2Instance":  0,
-                                 "axiomAudit":  0
-                             },
-                  "phaseModelOutputSha256":  null,
-                  "phaseStructureOutputSha256":  null,
-                  "exteriorModelOutputSha256":  null,
-                  "connectionOutputSha256":  "02d1cc5a9c301fdd69b755b6d34a449579b356d79aadd063df69937e199b7880",
-                  "mainOutputSha256":  "652e1bdb8fbb8edbdc37d08cce1c72abb822d1f1397daf2e33a6a580bf9466d6",
-                  "threeDOutputSha256":  "fcb75fa007ee6d1770e1c65d9cb1b89d7d6d9eb3e2f81cb676b8c83b6fef75a1",
-                  "l2OutputSha256":  "6abd42933c892cd5092c3ddabf913ed53ac1d75ee26390bf89c588c8117ff389",
-                  "instanceOutputSha256":  "4555f6e8a6022974960c50255f8b599103681edb7b12f0ee9f372305b2bb28a6",
-                  "warningsPreserved":  true
-              },
-    "axiomAudit":  {
-                       "integrated":  "\u0027BerryConnection.BerryConnection_GaugeTransformationIdentity\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.BerryConnection_GaugeTransformComposition\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.BerryConnection_GaugeTransformationLaw\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryCurvature.BerryCurvature_GaugeInvariance\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryCurvature.FirstChernNumber_Integrality\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryCurvature.FirstChernNumber_TopologicalInvariance\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryCurvature.TotalChernNumber_FullBandVanishing\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027curl_linear_subtraction\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027curl_of_gradient_zero\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryCurvature_gauge_invariance\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.BlochL2State_normalization_integral\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.BlochL2State_gauge_transformation_law\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.constantBlochL2State\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.constantBlochL2State_gauge_law\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.BerryPhase_GaugeInvariance\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.BerryPhase_GaugeInvariance_refined\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.exteriorDerivativeOfBerryConnection\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.exteriorDerivativeOfBerryConnection_gauge_invariant\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryCurvature.curvatureXYFromBerryConnection\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryCurvature.zeroBerryCurvatureModel\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]",
-                       "independentPhaseModel":  null,
-                       "independentPhaseStructure":  null,
-                       "independentExterior":  null
-                   },
-    "validation":  {
-                       "integrationUnitTestPassed":  true,
-                       "phasePatchUnitTestPassed":  true,
-                       "phasePatchSynchronized":  true,
-                       "phasePatchApplicationMatchesGenerated":  true,
-                       "phaseStructurePatchUnitTestPassed":  true,
-                       "phaseStructurePatchSynchronized":  true,
-                       "phaseStructurePatchApplicationMatchesGenerated":  true,
-                       "exteriorPatchUnitTestPassed":  true,
-                       "exteriorPatchSynchronized":  true,
-                       "exteriorPatchApplicationMatchesGenerated":  true,
-                       "curvaturePatchUnitTestPassed":  true,
-                       "curvaturePatchSynchronized":  true,
-                       "curvaturePatchApplicationMatchesGenerated":  true,
-                       "independentModelsAudited":  false,
-                       "independentPhaseModelProved":  null,
-                       "independentPhaseStructureProved":  null,
-                       "independentExteriorGaugeInvarianceProved":  null,
-                       "refinedBerryPhaseDefinitionPresent":  true,
-                       "legacyBerryPhasePropRemoved":  true,
-                       "integralDefinitionPrecedesStructure":  true,
-                       "exteriorDerivativeComputed":  true,
-                       "exteriorGaugeInvariantProved":  true,
-                       "curvatureDefinitionPresent":  true,
-                       "zeroCurvatureInstanceConstructed":  true,
-                       "legacyCurvaturePropRemoved":  true,
-                       "fullDifferentialFormsCalculusProved":  false,
-                       "sequentialPatchApplication":  true,
-                       "combinedBuildSucceeded":  true,
-                       "patchedConnectionUsedByCurvature":  true,
-                       "l2UsesPatchedConnection":  true,
-                       "duplicateStandaloneGaugeLawImportsRemoved":  true,
-                       "standardAxiomsOnlyForTwentyTargets":  true,
-                       "newIncrementalPatchesCreated":  true,
-                       "newDuplicateCombinedPatchCreated":  false,
-                       "generalTwoDimensionalLineIntegralProved":  false,
-                       "multiValuedPhaseWindingProved":  false,
-                       "forbiddenPlaceholderOrNewAxiomInTargets":  false,
-                       "externalSourceModified":  false,
-                       "fullProjectBuilt":  false
-                   },
-    "boundaries":  [
-                       "Independent model builds were skipped in this mode and are covered by berry-independent-models-lean-audit.json.",
-                       "berryPhaseIntegral precedes the refined BerryPhase structure; its definition field is an actual integral equation, not Prop.",
-                       "Exterior derivative is a computable complex 2D component; gauge invariance requires C2 regularity and component differentiability.",
-                       "BerryCurvature and BlochL2State are compiled against the fully patched BerryConnection, not the original dependency.",
-                       "The twenty integrated targets use only standard axioms; independent targets are covered by their own audit entry point when IntegrationOnly is selected.",
-                       "General differential forms, de Rham cohomology, general two-dimensional line integrals and multivalued phase winding remain open.",
-                       "The Dirac instance is a computable test case, not a general Brillouin-zone measure or a construction from old Props.",
-                       "Conditional Chern invariance and zero-sum hypotheses are not gap-preserving perturbation or completeness-based full-band proofs.",
-                       "The external TOE-SYLVA source tree is only read; the full Lake project is not built by this script."
-                   ]
+{
+    "schemaVersion": 7,
+    "status": "success",
+    "scope": "Downstream integration of eleven patches and twenty targets; eight independent models are covered by a separate audit script",
+    "integrationOnly": true,
+    "independentModelsReport": "research/formalization/berry-independent-models-lean-audit.json",
+    "source": {
+        "repository": "TOE-SYLVA-pull",
+        "root": "D:\\kimi-workspace\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization",
+        "commit": "LOCAL-ONLY-NOT-PUBLIC: 06cb70e503f60bd0c4a5bcadd4e9a0e837fcd01b",
+        "originalSha256": {
+            "BerryConnection.lean": "2e0066e9063e3639ba16ce6105aaf965685e54a7a7c12f6ebef55ae6c5fc0ee8",
+            "BerryCurvature.lean": "de9bcbd15cecc346b2a9135b8b44cb21cc3db4422775506d08928b94a8f5958d",
+            "TOE_SYLVA_Solutions/BerryCurvature_GaugeInvariance.lean": "902c7e400e061bbac6d9c2955b463ba6adca4b3e12bd98e3b117524432df62c8"
+        },
+        "preparedConnectionSha256": "1f8f1db13fe48008e2c573f59978a2bff8abe8236210a7897cfc436f9ebf9667",
+        "phasePatchedConnectionSha256": "3c153f865a30d55bec44c493764259eb8123f5c74483ad96b419f31c06c9ab28",
+        "refinedConnectionSha256": "f70ceaea81f412caf8b32ee4e7f521a77e1538e9e2d6355c2c83054c90c0a2ae",
+        "exteriorPatchedConnectionSha256": "a1434ad63dcabe9d8f46612eecca5e4e9a32e188658922b686a668d2d54ce257",
+        "curvaturePatchedMainSha256": "29b1e4c7caedc96a799d40ca7cbacb95b2de77cc2d32a0dd88faf620b8da4c6b",
+        "preparedMainSha256": "718222984706149232a79d89a0314d204c9718755c0c62524f7f5afad450b8ac",
+        "prepared3DSha256": "ac521197cdf7e618d0fb6c11f8dff7d6635218b355b252830acb788717273531",
+        "l2ProofSha256": "ffae590e93595c2c3426670cfb55715ca395f87bc9f18f6e7e6a503371ba0cd3",
+        "instanceProofSha256": "bf250e7beaf40c472fdaadc91c164ce99c1c544ffc326398a838e6e60f668a60",
+        "phaseProofSha256": "fd05ee211439b4c9da42185c29b09d246cf3b81591d2f9005ced34b4e811a5fd",
+        "phaseStructureProofSha256": "8a9fa4fdca1fe2bd840baf68c3fd71af18122744c73797f537d6fb9e97590fa7",
+        "exteriorProofSha256": "49dc2aac87d7b054167606708dd90efeccebf08287406f51ada53d0182bf81a5",
+        "curvatureProofSha256": "50d44bf6fabdcdd5e3159284e83d4c0d020c279979ff026c413e21b42a93a211",
+        "phasePatchSha256": "857c343b8e08d10379c289e1bd2f5649f9e35df35cc5cfca18f3bb8964c9ec5f",
+        "phaseStructurePatchSha256": "f26cc049e12a205b6a5228e0df4c22da94afacbe742e3a761c699ad2ac20e7cc",
+        "exteriorPatchSha256": "6bca91cfaf365de76558471e142401b3e4b099e7c59000596aeb9e21533d6c36",
+        "curvaturePatchSha256": "ad0296d9047570c88d557e1aefa047262bcd4a4e77f3723b29f8b9287959b403",
+        "patches": [
+            {
+                "patch": "berry-connection-gauge-identity.patch",
+                "exitCode": 0,
+                "sha256": "db48059861fe07bfa0f1e39f93f475969a0056463e80db99cb243e0a639ccaea"
+            },
+            {
+                "patch": "berry-connection-gauge-composition.patch",
+                "exitCode": 0,
+                "sha256": "ad26ae3efbf610a93651dcaff2e5b2453120ac687d9886b5c299dcd30ea0b64f"
+            },
+            {
+                "patch": "berry-connection-gauge-law.patch",
+                "exitCode": 0,
+                "sha256": "f399c3c7b2fb2fc9c033fde66b107012453a13975d1fa7ed9f8ebf604f9042c0"
+            },
+            {
+                "patch": "berry-curvature-gauge-invariance.patch",
+                "exitCode": 0,
+                "sha256": "74ec2425b8a5b5d01d5d6041a7d3a13ba9ff0b1a73dca82f5cf96aa97ad4aafb"
+            },
+            {
+                "patch": "berry-curvature-gauge-invariance-3d.patch",
+                "exitCode": 0,
+                "sha256": "4bab16a2570081b491bd13a580611a36108581d945a03a63dea985fd22afb237"
+            },
+            {
+                "patch": "first-chern-invariance.patch",
+                "exitCode": 0,
+                "sha256": "c8d5e00fae5bc6e47d646f8e457e1bcc91f5064960f393d3258387e8d6369499"
+            },
+            {
+                "patch": "total-chern-number.patch",
+                "exitCode": 0,
+                "sha256": "5714f8da7a83419933fbc32c9a8839dbfd32297c0d45316620524bfe05a2e20f"
+            }
+        ],
+        "leanVersion": "4.29.0 / 98dc76e3c0a9b856c9b98726b713fb04fab16740"
+    },
+    "build": {
+        "stages": {
+            "integrationPreparation": 0,
+            "phasePatchApplication": 0,
+            "phaseStructurePatchApplication": 0,
+            "exteriorPatchApplication": 0,
+            "curvaturePatchApplication": 0,
+            "bloch": 0,
+            "connection": 0,
+            "main": 0,
+            "threeD": 0,
+            "l2": 0,
+            "l2Instance": 0,
+            "axiomAudit": 0
+        },
+        "phaseModelOutputSha256": null,
+        "phaseStructureOutputSha256": null,
+        "exteriorModelOutputSha256": null,
+        "connectionOutputSha256": "02d1cc5a9c301fdd69b755b6d34a449579b356d79aadd063df69937e199b7880",
+        "mainOutputSha256": "652e1bdb8fbb8edbdc37d08cce1c72abb822d1f1397daf2e33a6a580bf9466d6",
+        "threeDOutputSha256": "fcb75fa007ee6d1770e1c65d9cb1b89d7d6d9eb3e2f81cb676b8c83b6fef75a1",
+        "l2OutputSha256": "6abd42933c892cd5092c3ddabf913ed53ac1d75ee26390bf89c588c8117ff389",
+        "instanceOutputSha256": "4555f6e8a6022974960c50255f8b599103681edb7b12f0ee9f372305b2bb28a6",
+        "warningsPreserved": true
+    },
+    "axiomAudit": {
+        "integrated": "'BerryConnection.BerryConnection_GaugeTransformationIdentity' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.BerryConnection_GaugeTransformComposition' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.BerryConnection_GaugeTransformationLaw' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryCurvature.BerryCurvature_GaugeInvariance' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryCurvature.FirstChernNumber_Integrality' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryCurvature.FirstChernNumber_TopologicalInvariance' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryCurvature.TotalChernNumber_FullBandVanishing' depends on axioms: [propext, Classical.choice, Quot.sound] 'curl_linear_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound] 'curl_of_gradient_zero' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryCurvature_gauge_invariance' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.BlochL2State_normalization_integral' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.BlochL2State_gauge_transformation_law' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.constantBlochL2State' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.constantBlochL2State_gauge_law' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.BerryPhase_GaugeInvariance' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.BerryPhase_GaugeInvariance_refined' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.exteriorDerivativeOfBerryConnection' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.exteriorDerivativeOfBerryConnection_gauge_invariant' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryCurvature.curvatureXYFromBerryConnection' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryCurvature.zeroBerryCurvatureModel' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "independentPhaseModel": null,
+        "independentPhaseStructure": null,
+        "independentExterior": null
+    },
+    "validation": {
+        "integrationUnitTestPassed": true,
+        "phasePatchUnitTestPassed": true,
+        "phasePatchSynchronized": true,
+        "phasePatchApplicationMatchesGenerated": true,
+        "phaseStructurePatchUnitTestPassed": true,
+        "phaseStructurePatchSynchronized": true,
+        "phaseStructurePatchApplicationMatchesGenerated": true,
+        "exteriorPatchUnitTestPassed": true,
+        "exteriorPatchSynchronized": true,
+        "exteriorPatchApplicationMatchesGenerated": true,
+        "curvaturePatchUnitTestPassed": true,
+        "curvaturePatchSynchronized": true,
+        "curvaturePatchApplicationMatchesGenerated": true,
+        "independentModelsAudited": false,
+        "independentPhaseModelProved": null,
+        "independentPhaseStructureProved": null,
+        "independentExteriorGaugeInvarianceProved": null,
+        "refinedBerryPhaseDefinitionPresent": true,
+        "legacyBerryPhasePropRemoved": true,
+        "integralDefinitionPrecedesStructure": true,
+        "exteriorDerivativeComputed": true,
+        "exteriorGaugeInvariantProved": true,
+        "curvatureDefinitionPresent": true,
+        "zeroCurvatureInstanceConstructed": true,
+        "legacyCurvaturePropRemoved": true,
+        "fullDifferentialFormsCalculusProved": false,
+        "sequentialPatchApplication": true,
+        "combinedBuildSucceeded": true,
+        "patchedConnectionUsedByCurvature": true,
+        "l2UsesPatchedConnection": true,
+        "duplicateStandaloneGaugeLawImportsRemoved": true,
+        "standardAxiomsOnlyForTwentyTargets": true,
+        "newIncrementalPatchesCreated": true,
+        "newDuplicateCombinedPatchCreated": false,
+        "generalTwoDimensionalLineIntegralProved": false,
+        "multiValuedPhaseWindingProved": false,
+        "forbiddenPlaceholderOrNewAxiomInTargets": false,
+        "externalSourceModified": false,
+        "fullProjectBuilt": false
+    },
+    "boundaries": [
+        "Independent model builds were skipped in this mode and are covered by berry-independent-models-lean-audit.json.",
+        "berryPhaseIntegral precedes the refined BerryPhase structure; its definition field is an actual integral equation, not Prop.",
+        "Exterior derivative is a computable complex 2D component; gauge invariance requires C2 regularity and component differentiability.",
+        "BerryCurvature and BlochL2State are compiled against the fully patched BerryConnection, not the original dependency.",
+        "The twenty integrated targets use only standard axioms; independent targets are covered by their own audit entry point when IntegrationOnly is selected.",
+        "General differential forms, de Rham cohomology, general two-dimensional line integrals and multivalued phase winding remain open.",
+        "The Dirac instance is a computable test case, not a general Brillouin-zone measure or a construction from old Props.",
+        "Conditional Chern invariance and zero-sum hypotheses are not gap-preserving perturbation or completeness-based full-band proofs.",
+        "The external TOE-SYLVA source tree is only read; the full Lake project is not built by this script."
+    ]
 }

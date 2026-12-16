@@ -1,49 +1,49 @@
-﻿{
-    "schemaVersion":  2,
-    "status":  "success",
-    "scope":  "L2 refinement on the patched BerryConnection with old-state coherence, normalization and the Hilbert gauge law; no normalization from old Props",
-    "source":  {
-                   "repository":  "TOE-SYLVA-pull",
-                   "root":  "D:\\kimi-workspace\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization",
-                   "commit":  "06cb70e503f60bd0c4a5bcadd4e9a0e837fcd01b",
-                   "preparedConnectionSha256":  "1f8f1db13fe48008e2c573f59978a2bff8abe8236210a7897cfc436f9ebf9667",
-                   "oldStateType":  "BerryConnection.NormalizedBlochState",
-                   "proofFile":  "research/formalization/BlochL2State.lean",
-                   "proofSha256":  "ffae590e93595c2c3426670cfb55715ca395f87bc9f18f6e7e6a503371ba0cd3",
-                   "leanVersion":  "4.29.0 / 98dc76e3c0a9b856c9b98726b713fb04fab16740"
-               },
-    "build":  {
-                  "stages":  {
-                                 "integrationPreparation":  0,
-                                 "bloch":  0,
-                                 "connection":  0,
-                                 "proof":  0,
-                                 "audit":  0
-                             },
-                  "outputSha256":  "a5c2dfe07bfc8d25ec8fb955f5e4cf7a85d99bc726e5e8419fa6738944e5c6f7",
-                  "warningsPreserved":  true
-              },
-    "axiomAudit":  {
-                       "exitCode":  0,
-                       "output":  "\u0027BerryConnection.BlochL2State_normalization_integral\u0027 depends on axioms: [propext, Classical.choice, Quot.sound] \u0027BerryConnection.BlochL2State_gauge_transformation_law\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]",
-                       "log":  "C:\\Users\\一梦\\Documents\\kimi\\workspace\\.worktrees\\provider-main-integration\\.tmp\\bloch-l2-state-patched-verification\\bloch-l2-axioms.log"
-                   },
-    "validation":  {
-                       "patchedConnectionUsed":  true,
-                       "duplicateStandaloneGaugeLawImportsRemoved":  true,
-                       "coherentFieldPresent":  true,
-                       "normalizationIntegralProved":  true,
-                       "oldPropUsedAsProof":  false,
-                       "fullOldStateNormalizationFromProp":  false,
-                       "forbiddenPlaceholderOrNewAxiom":  false,
-                       "externalSourceModified":  false,
-                       "fullProjectBuilt":  false
-                   },
-    "boundaries":  [
-                       "BlochL2State requires an actual L2 vector, ae coherence and pointwise normalization as explicit evidence.",
-                       "The result does not construct these objects from the old unconstrained NormalizedBlochState Props.",
-                       "The scalar tower is proved through Subtype.ext and the underlying AEEqFun smul_assoc.",
-                       "Other placeholders and the full Bloch L2 construction from old sources remain open.",
-                       "The external TOE-SYLVA source tree is only read; all build products stay in OutputDirectory."
-                   ]
+{
+    "schemaVersion": 2,
+    "status": "success",
+    "scope": "L2 refinement on the patched BerryConnection with old-state coherence, normalization and the Hilbert gauge law; no normalization from old Props",
+    "source": {
+        "repository": "TOE-SYLVA-pull",
+        "root": "D:\\kimi-workspace\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization",
+        "commit": "LOCAL-ONLY-NOT-PUBLIC: 06cb70e503f60bd0c4a5bcadd4e9a0e837fcd01b",
+        "preparedConnectionSha256": "1f8f1db13fe48008e2c573f59978a2bff8abe8236210a7897cfc436f9ebf9667",
+        "oldStateType": "BerryConnection.NormalizedBlochState",
+        "proofFile": "research/formalization/BlochL2State.lean",
+        "proofSha256": "ffae590e93595c2c3426670cfb55715ca395f87bc9f18f6e7e6a503371ba0cd3",
+        "leanVersion": "4.29.0 / 98dc76e3c0a9b856c9b98726b713fb04fab16740"
+    },
+    "build": {
+        "stages": {
+            "integrationPreparation": 0,
+            "bloch": 0,
+            "connection": 0,
+            "proof": 0,
+            "audit": 0
+        },
+        "outputSha256": "a5c2dfe07bfc8d25ec8fb955f5e4cf7a85d99bc726e5e8419fa6738944e5c6f7",
+        "warningsPreserved": true
+    },
+    "axiomAudit": {
+        "exitCode": 0,
+        "output": "'BerryConnection.BlochL2State_normalization_integral' depends on axioms: [propext, Classical.choice, Quot.sound] 'BerryConnection.BlochL2State_gauge_transformation_law' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "log": "C:\\Users\\一梦\\Documents\\kimi\\workspace\\.worktrees\\provider-main-integration\\.tmp\\bloch-l2-state-patched-verification\\bloch-l2-axioms.log"
+    },
+    "validation": {
+        "patchedConnectionUsed": true,
+        "duplicateStandaloneGaugeLawImportsRemoved": true,
+        "coherentFieldPresent": true,
+        "normalizationIntegralProved": true,
+        "oldPropUsedAsProof": false,
+        "fullOldStateNormalizationFromProp": false,
+        "forbiddenPlaceholderOrNewAxiom": false,
+        "externalSourceModified": false,
+        "fullProjectBuilt": false
+    },
+    "boundaries": [
+        "BlochL2State requires an actual L2 vector, ae coherence and pointwise normalization as explicit evidence.",
+        "The result does not construct these objects from the old unconstrained NormalizedBlochState Props.",
+        "The scalar tower is proved through Subtype.ext and the underlying AEEqFun smul_assoc.",
+        "Other placeholders and the full Bloch L2 construction from old sources remain open.",
+        "The external TOE-SYLVA source tree is only read; all build products stay in OutputDirectory."
+    ]
 }

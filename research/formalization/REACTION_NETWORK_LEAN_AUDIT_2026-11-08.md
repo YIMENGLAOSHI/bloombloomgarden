@@ -2,7 +2,7 @@
 
 **日期**：2026-11-08
 **状态**：选定 Lake 目标与选定声明通过，已形成两份历史快照；不是全库构建，不是物理语义证明
-**源码**：TOE-SYLVA-pull，提交 `06cb70e503f60bd0c4a5bcadd4e9a0e837fcd01b`
+**源码**：TOE-SYLVA-pull，提交 `[LOCAL-ONLY-NOT-PUBLIC: 06cb70e503f60bd0c4a5bcadd4e9a0e837fcd01b (见 yimeng2026/DECISION-2026-12-16-toe-pfe-bloom.md §1.1)]`
 **源码文件**：`PhysicalChemistry/ReactionNetwork.lean`
 **源码 SHA-256**：`1fcfeb8a662e73ebb9b40239835d4c6aaaa3bc3194b03e9db07abcb5f27d160b`
 

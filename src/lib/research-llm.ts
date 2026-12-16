@@ -1,4 +1,11 @@
-/** Kimi-native research calls with optional, explicitly selected external providers. */
+/**
+ * Kimi-native research calls with optional, explicitly selected external providers.
+ *
+ * NOTE 2026-12-16: Default provider is Kimi. TOE-SYLVA 侧 framework/paper_screen/run_pipeline.py
+ * 仍以 provider="zhipu" 为默认值，两端契约已漂移（bloom → Kimi-only，TOE → Zhipu 默认）。
+ * 本文件的 provider 选择逻辑不向 TOE 侧外推。契约漂移详情：
+ * yimeng2026/DECISION-2026-12-16-toe-pfe-bloom.md §1.3。
+ */
 
 import { getKimiGateway, kimiChat, type KimiChatResponse } from "./kimi-gateway";
 import { requireLlmText } from "./llm-content";
