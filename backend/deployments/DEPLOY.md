@@ -232,6 +232,15 @@ docker exec -it [容器名] /bin/bash
 
 ## Railway部署
 
+配置文件为 `railway.json`。**该文件必须是严格合法的 JSON**（Railway 用标准 JSON 解析器读取），
+因此不能写 `#` 注释；本节的说明即为原先写在 JSON 顶部的注释内容：
+
+- `railway.json` 是 Railway 平台的部署配置，配合 `railway up` 使用；
+- `build.builder=DOCKERFILE` 指定用 `Dockerfile.railway` 构建；
+- `deploy.startCommand` 用 `docker-compose -f docker-compose.railway.yml up -d` 启动；
+- 健康检查路径 `/health`，超时 300 秒；
+- 重启策略 `ON_FAILURE`，最多重试 3 次；`production` 环境副本数为 1。
+
 ```bash
 # 安装Railway CLI
 npm install -g @railway/cli
