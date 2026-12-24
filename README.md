@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `TypeScript` · 最近推送 2026-12-14 · 382 次提交 · **工程枢纽与生态**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `TypeScript` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/bloombloomgarden/commits/main) · **工程枢纽与生态**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 千界花园是一套由 Kimi 驱动的研究与工程控制系统：Next 研究 API + Express 编排后端 + 同一 Kimi 集群执行层。页面、Vite 前端和 Electron 已移除，研究对象、群组、任务、工作流、知识库、验证与审计能力保留。
 
@@ -18,7 +18,7 @@
 - `KIMI_API_KEY` 只用于模型调用，`GARDEN_AGENT_TOKEN` 只用于授权调用花园；
 - 文本解析不是 Lean 编译，零 sorry 不是完整证明，LLM 评议不是独立证明；
 - 操作数量、论文数量和生成速度不作为科研真实性指标。
-- 证据记录格式见 [yimeng2026/evidence-schema](https://github.com/yimeng2026/evidence-schema)。
+- 证据记录格式见 [YIMENGLAOSHI/evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema)。
 
 ## 安装与启动
 
@@ -101,13 +101,13 @@ MIT，见 [LICENSE](LICENSE)。
 
 | 项目 | 关系 |
 |---|---|
-| [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
-| [garden-registry](https://github.com/yimeng2026/garden-registry) | 运营登记 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 总目录 |
+| [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) | 运营登记 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
 
-| [bloom-scores](https://github.com/yimeng2026/bloom-scores) | 十四套件乐谱发布仓（与 score-universal-ir 来源闭环） |
+| [bloom-scores](https://github.com/YIMENGLAOSHI/bloom-scores) | 十四套件乐谱发布仓（与 score-universal-ir 来源闭环） |
