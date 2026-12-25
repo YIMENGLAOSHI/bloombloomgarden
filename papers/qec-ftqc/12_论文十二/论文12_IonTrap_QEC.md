@@ -1,3 +1,19 @@
+---
+title: "论文十二：离子阱量子纠错方案（MS门，长程连接，高维表面码）"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "离子阱量子计算"
+  - "Mølmer-Sørensen门"
+  - "量子纠错"
+  - "表面码"
+  - "长程连接"
+  - "高维拓扑码"
+  - "纠错阈值"
+  - "串扰效应"
+---
 # 论文十二：离子阱量子纠错方案（MS门，长程连接，高维表面码）
 
 **英文标题**: Ion-Trap Quantum Error Correction with Mølmer-Sørensen Gates, Long-Range Connectivity, and High-Dimensional Surface Codes
@@ -93,7 +109,7 @@ $$
 
 | 误差来源 | 物理机制 | 典型数值 | 抑制方法 |
 |---------|---------|---------|---------|
-| 激光涨落 | $|\delta\Omega/\Omega|^2$ | $10^{-5}$ | 功率稳定反馈 |
+| 激光涨落 | $\vert \delta\Omega/\Omega\vert ^2$ | $10^{-5}$ | 功率稳定反馈 |
 | 热声子 | $\bar{n}_m(\eta\Omega/\delta)^2$ | $10^{-4}$ | 基态冷却 |
 | 散射 | $\Gamma_{\text{sc}} / \Omega$ | $10^{-4}$ | 远失谐驱动 |
 | 串扰 | $\Omega_{\text{off}}^2 / \Omega_0^2$ | $10^{-3}$ | 空间寻址优化 |

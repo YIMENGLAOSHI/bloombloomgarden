@@ -1,3 +1,19 @@
+---
+title: "论文十四：容错量子计算标准化路线图"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "容错量子计算"
+  - "量子纠错基准测试"
+  - "标准化路线图"
+  - "关键绩效指标"
+  - "纠错阈值"
+  - "码距扩展"
+  - "跨平台互操作"
+  - "逻辑量子比特"
+---
 # 论文十四：容错量子计算标准化路线图
 
 **英文标题**: Standardization Roadmap for Fault-Tolerant Quantum Computing: QEC Benchmarks, Milestones, KPIs, and Literature Synthesis

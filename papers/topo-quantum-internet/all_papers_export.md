@@ -1,3 +1,19 @@
+---
+title: "Birch 与 Swinnerton-Dyer 猜想：$L$-函数、椭圆曲线与算术几何的皇冠"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Birch-Swinnerton-Dyer 猜想"
+  - "椭圆曲线"
+  - "Mordell-Weil 定理"
+  - "Hasse-Weil $L$-函数"
+  - "欧拉系"
+  - "Gross-Zagier 公式"
+  - "形式化验证"
+  - "Lean 4"
+---
 
 ============================================================
 FILE: BSD_猜想_学术论文.md

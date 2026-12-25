@@ -1,3 +1,17 @@
+---
+title: "Altermagnet–超导体异质结中的高阶拓扑 Majorana 角点模及其 Néel 矢量操控"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Altermagnet"
+  - "高阶拓扑超导"
+  - "Majorana 角点模"
+  - "Néel 矢量"
+  - "d-wave 自旋劈裂"
+  - "BdG 方程"
+---
 # Altermagnet–超导体异质结中的高阶拓扑 Majorana 角点模及其 Néel 矢量操控
 
 **摘要**：Altermagnet（交错磁体）作为具有零净磁化但动量空间自旋交替极化的新型磁性材料，为拓扑超导与 Majorana 零能模的实现提供了无杂散磁场、无自旋轨道耦合的替代平台。本文基于二维正方晶格紧束缚模型，在 d-wave altermagnetic 自旋劈裂与 s-wave 超导配对耦合的 Bogoliubov–de Gennes（BdG）框架下，数值研究了高阶拓扑超导相中的 Majorana 角点模。主要发现：（i）在交换耦合 J–化学势 μ 参数空间中，系统存在三个相区：拓扑平庸相、一阶拓扑超导相（陈数 |C|=1，手性 Majorana 边缘态）以及二阶拓扑超导相（C=0，四个角点各束缚一个 Majorana 零能模）；（ii）引入子晶格势不对称性 M 是实现高阶拓扑的关键——角点模的波函数呈指数局域于四个几何角点，特征衰减长度 ξ ≈ 2.3 晶格常数；（iii）Néel 矢量方位角 φ 的旋转可周期性调控角点模能量与空间分布，在 φ = π/2 时角点模与体态发生显著杂化，而在 φ = 0 和 π 时恢复纯净的角点局域态。该模型与 Hodge 等人 [1] 提出的 AM-SC 可扩展编织平台及 McArdle 等人 [2] 的蜂窝晶格高阶拓扑超导理论相衔接，为实验材料（RuO₂、CrSb、MnTe）中实现可操控 Majorana 角点模提供了定量设计参考。

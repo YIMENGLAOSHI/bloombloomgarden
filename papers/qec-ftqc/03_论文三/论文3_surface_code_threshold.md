@@ -1,12 +1,21 @@
 ---
-Title-CN: 论文三：表面码纠错阈值数值模拟
-Title-EN: Paper III: Numerical Simulation of Surface Code Error Correction Threshold
-Author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
-Affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
-Date: 2025-07-01
-Category: QEC-FTQC 系列 | 论文 3/14 | 量子纠错 · 表面码 · 蒙特卡洛方法
+title: 论文三：表面码纠错阈值数值模拟
+title_en: Paper III: Numerical Simulation of Surface Code Error Correction Threshold
+author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
+affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
+date: 2025-07-01
+category: QEC-FTQC 系列 | 论文 3/14 | 量子纠错 · 表面码 · 蒙特卡洛方法
+version: "v1.0"
+keywords:
+  - "量子纠错"
+  - "表面码"
+  - "纠错阈值"
+  - "蒙特卡洛模拟"
+  - "有限尺寸标度"
+  - "最小权重完美匹配"
+  - "码距 scaling"
+  - "容错量子计算"
 ---
-
 # 表面码纠错阈值数值模拟（码距 Scaling、蒙特卡洛、$p_{\text{th}} \approx 1\%$）
 
 **Numerical Simulation of Surface Code Error Correction Threshold**

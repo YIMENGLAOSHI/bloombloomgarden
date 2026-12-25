@@ -1,3 +1,19 @@
+---
+title: "量子比特退相干机制与噪声谱分析（T1/T2/Ramsey，密度矩阵演化）"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "量子退相干"
+  - "能量弛豫时间 $T_1$"
+  - "退相干时间 $T_2$"
+  - "Ramsey干涉"
+  - "噪声功率谱密度"
+  - "Lindblad主方程"
+  - "密度矩阵"
+  - "Bloch球"
+---
 # 量子比特退相干机制与噪声谱分析（T1/T2/Ramsey，密度矩阵演化）
 
 **Quantum Bit Decoherence Mechanisms and Noise Spectral Analysis (T1/T2/Ramsey, Density Matrix Evolution)**

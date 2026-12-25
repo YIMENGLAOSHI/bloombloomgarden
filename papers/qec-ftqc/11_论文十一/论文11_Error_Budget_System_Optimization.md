@@ -1,12 +1,21 @@
 ---
-Title-CN: 论文十一：量子处理器错误预算与系统优化
-Title-EN: Paper XI: Quantum Processor Error Budgeting and System Optimization — Full-Stack Error Models and Resource Estimation
-Author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
-Affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
-Date: 2026-07-05
-Category: QEC-FTQC 系列 | 论文 11/14 | 全栈误差模型 · 资源估算 · 系统优化
+title: 论文十一：量子处理器错误预算与系统优化
+title_en: Paper XI: Quantum Processor Error Budgeting and System Optimization — Full-Stack Error Models and Resource Estimation
+author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
+affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
+date: 2026-07-05
+category: QEC-FTQC 系列 | 论文 11/14 | 全栈误差模型 · 资源估算 · 系统优化
+version: "v1.0"
+keywords:
+  - "量子处理器"
+  - "错误预算"
+  - "全栈误差模型"
+  - "资源估算"
+  - "系统优化"
+  - "表面码"
+  - "超导量子比特"
+  - "退相干时间"
 ---
-
 # 量子处理器错误预算与系统优化（全栈误差模型，资源估算）
 
 **Quantum Processor Error Budgeting and System Optimization**

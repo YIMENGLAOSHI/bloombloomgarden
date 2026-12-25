@@ -1,12 +1,21 @@
 ---
-Title-CN: 论文十：实时解码器的经典计算架构
-Title-EN: Paper X: Classical Computing Architecture for Real-Time Quantum Error Decoding
-Author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
-Affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
-Date: 2025-07-01
-Category: QEC-FTQC 系列 | 论文 10/14 | 量子纠错 · 实时解码 · 经典计算架构
+title: 论文十：实时解码器的经典计算架构
+title_en: Paper X: Classical Computing Architecture for Real-Time Quantum Error Decoding
+author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
+affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
+date: 2025-07-01
+category: QEC-FTQC 系列 | 论文 10/14 | 量子纠错 · 实时解码 · 经典计算架构
+version: "v1.0"
+keywords:
+  - "量子纠错"
+  - "实时解码"
+  - "表面码"
+  - "经典计算架构"
+  - "延迟分析"
+  - "并行解码"
+  - "吞吐率"
+  - "FPGA"
 ---
-
 # 实时解码器的经典计算架构（延迟分析，并行解码，吞吐率）
 
 **Classical Computing Architecture for Real-Time Quantum Error Decoding**

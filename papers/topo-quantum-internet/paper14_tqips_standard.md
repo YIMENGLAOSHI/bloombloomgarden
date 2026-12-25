@@ -1,3 +1,19 @@
+---
+title: "拓扑量子互联网协议栈标准：从五层模型到跨层纠缠模块"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "拓扑量子互联网"
+  - "协议栈标准"
+  - "全局纠缠模块"
+  - "拓扑路由"
+  - "量子中继器"
+  - "实时量子纠错"
+  - "标准成熟度"
+  - "跨层优化"
+---
 # 拓扑量子互联网协议栈标准：从五层模型到跨层纠缠模块
 
 > **Topological Quantum Internet Protocol Stack Standard: From Five-Layer Model to Cross-Layer Entanglement Modules**

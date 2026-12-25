@@ -1,3 +1,19 @@
+---
+title: "论文七：魔术态蒸馏与T门容错实现"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "魔术态蒸馏"
+  - "T门"
+  - "Reed-Muller码"
+  - "Bravyi-Haah码"
+  - "三正交结构"
+  - "容错量子计算"
+  - "资源开销"
+  - "产率优化"
+---
 # 论文七：魔术态蒸馏与T门容错实现
 
 **英文标题**: Magic State Distillation and Fault-Tolerant T-Gate Implementation
@@ -33,8 +49,7 @@ T门在量子计算中的重要性源于其与非Clifford操作的等价性。�
 魔术态 $|A_\theta\rangle$ 定义为：
 
 $$
-|A_\theta\rangle = \frac{1}{\sqrt{2}}\left(|0\rangle + e^{i\pi/4}|1\rangle\right) = T|+\rangle
-$$
+\|A_\theta\rangle = \frac{1}{\sqrt{2}}\left(\|0\rangle + e^{i\pi/4}\|1\rangle\right) = T\|+\rangle$$
 
 其中 $T = \text{diag}(1, e^{i\pi/4})$ 为T门算符。该态在Bloch球上位于赤道上方 $\pi/4$ 方位角处，如图1所示。
 

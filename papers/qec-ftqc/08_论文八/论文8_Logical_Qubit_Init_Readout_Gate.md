@@ -1,12 +1,21 @@
 ---
-Title-CN: 论文八：逻辑量子比特的初始化、读取与门操作
-Title-EN: Paper VIII: Initialization, Readout, and Gate Operations of Logical Qubits
-Author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
-Affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
-Date: 2026-07-18
-Category: QEC-FTQC 系列 | 论文 8/14 | 量子纠错 · 逻辑量子比特 · 容错门操作
+title: 论文八：逻辑量子比特的初始化、读取与门操作
+title_en: Paper VIII: Initialization, Readout, and Gate Operations of Logical Qubits
+author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
+affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
+date: 2026-07-18
+category: QEC-FTQC 系列 | 论文 8/14 | 量子纠错 · 逻辑量子比特 · 容错门操作
+version: "v1.0"
+keywords:
+  - "量子纠错"
+  - "表面码"
+  - "逻辑量子比特"
+  - "初始化协议"
+  - "稳定子测量"
+  - "lattice surgery"
+  - "魔术态注入"
+  - "容错门操作"
 ---
-
 # 逻辑量子比特的初始化、读取与门操作（基于表面码与魔术态蒸馏）
 
 **Initialization, Readout, and Gate Operations of Logical Qubits**

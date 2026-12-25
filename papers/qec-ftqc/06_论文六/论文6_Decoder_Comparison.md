@@ -1,12 +1,21 @@
 ---
-Title-CN: 论文六：量子纠错解码器算法对比
-Title-EN: Comparative Analysis of Quantum Error Correction Decoders: MWPM, Belief Propagation, Union-Find, and Neural Networks
-Author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
-Affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
-Date: 2025-07-05
-Category: QEC-FTQC 系列 | 论文 6/14 | 量子纠错 · 解码器 · 算法对比
+title: 论文六：量子纠错解码器算法对比
+title_en: Comparative Analysis of Quantum Error Correction Decoders: MWPM, Belief Propagation, Union-Find, and Neural Networks
+author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
+affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
+date: 2025-07-05
+category: QEC-FTQC 系列 | 论文 6/14 | 量子纠错 · 解码器 · 算法对比
+version: "v1.0"
+keywords:
+  - "量子纠错解码器"
+  - "最小权重完美匹配"
+  - "置信传播"
+  - "并查集"
+  - "神经网络解码器"
+  - "纠错阈值"
+  - "表面码"
+  - "LDPC 量子码"
 ---
-
 # 量子纠错解码器算法对比（MWPM/BP/Union-Find/NN，依赖#3表面码和#5 LDPC数据）
 
 **英文标题**: Comparative Analysis of Quantum Error Correction Decoders: MWPM, Belief Propagation, Union-Find, and Neural Networks

@@ -1,12 +1,21 @@
 ---
-Title-CN: 论文九：级联码与代码转换
-Title-EN: Paper IX: Cascaded Codes and Code Switching
-Author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
-Affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
-Date: 2025-07-05
-Category: QEC-FTQC 系列 | 论文 9/14 | 量子纠错 · 级联码 · 代码转换 · 异构量子计算
+title: 论文九：级联码与代码转换
+title_en: Paper IX: Cascaded Codes and Code Switching
+author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
+affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
+date: 2025-07-05
+category: QEC-FTQC 系列 | 论文 9/14 | 量子纠错 · 级联码 · 代码转换 · 异构量子计算
+version: "v1.0"
+keywords:
+  - "量子纠错"
+  - "级联码"
+  - "代码转换"
+  - "表面码"
+  - "颜色码"
+  - "异构量子计算"
+  - "Steane 码"
+  - "容错量子架构"
 ---
-
 # 级联码与代码转换（级联码结构、代码转换协议、异构量子计算架构）
 
 **Cascaded Codes and Code Switching**

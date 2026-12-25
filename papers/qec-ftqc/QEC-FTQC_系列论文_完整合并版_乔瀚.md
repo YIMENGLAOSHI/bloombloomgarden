@@ -1,3 +1,19 @@
+---
+title: "量子纠错与容错量子计算"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "量子纠错"
+  - "容错量子计算"
+  - "表面码"
+  - "稳定子码"
+  - "纠错阈值"
+  - "LDPC量子码"
+  - "魔法态蒸馏"
+  - "逻辑量子比特"
+---
 # 量子纠错与容错量子计算
 
 **Quantum Error Correction and Fault-Tolerant Quantum Computing**
@@ -4133,8 +4149,7 @@ T门在量子计算中的重要性源于其与非Clifford操作的等价性。�
 魔术态 $|A_\theta\rangle$ 定义为：
 
 $$
-|A_\theta\rangle = \frac{1}{\sqrt{2}}\left(|0\rangle + e^{i\pi/4}|1\rangle\right) = T|+\rangle
-$$
+\|A_\theta\rangle = \frac{1}{\sqrt{2}}\left(\|0\rangle + e^{i\pi/4}\|1\rangle\right) = T\|+\rangle$$
 
 其中 $T = \text{diag}(1, e^{i\pi/4})$ 为T门算符。该态在Bloch球上位于赤道上方 $\pi/4$ 方位角处，如图1所示。
 
@@ -6975,7 +6990,7 @@ $$
 
 | 误差来源 | 物理机制 | 典型数值 | 抑制方法 |
 |---------|---------|---------|---------|
-| 激光涨落 | $|\delta\Omega/\Omega|^2$ | $10^{-5}$ | 功率稳定反馈 |
+| 激光涨落 | $\vert \delta\Omega/\Omega\vert ^2$ | $10^{-5}$ | 功率稳定反馈 |
 | 热声子 | $\bar{n}_m(\eta\Omega/\delta)^2$ | $10^{-4}$ | 基态冷却 |
 | 散射 | $\Gamma_{\text{sc}} / \Omega$ | $10^{-4}$ | 远失谐驱动 |
 | 串扰 | $\Omega_{\text{off}}^2 / \Omega_0^2$ | $10^{-3}$ | 空间寻址优化 |

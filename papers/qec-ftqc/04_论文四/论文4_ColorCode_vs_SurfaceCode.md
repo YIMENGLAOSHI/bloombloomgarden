@@ -1,12 +1,21 @@
 ---
-Title-CN: 论文四：颜色码与表面码纠错性能对比
-Title-EN: Paper IV: Comparative Analysis of Color Code and Surface Code Error Correction Performance
-Author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
-Affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
-Date: 2025-07-01
-Category: QEC-FTQC 系列 | 论文 4/14 | 量子纠错 · 颜色码 · 表面码 · 拓扑码比较
+title: 论文四：颜色码与表面码纠错性能对比
+title_en: Paper IV: Comparative Analysis of Color Code and Surface Code Error Correction Performance
+author: 千界花园学术系统 · QEC-FTQC 系列论文写作 Agent
+affiliation: 千界花园量子信息与容错计算实验室（QEC-FTQC Lab, Thousand-Realm Garden）
+date: 2025-07-01
+category: QEC-FTQC 系列 | 论文 4/14 | 量子纠错 · 颜色码 · 表面码 · 拓扑码比较
+version: "v1.0"
+keywords:
+  - "量子纠错"
+  - "颜色码"
+  - "表面码"
+  - "纠错阈值"
+  - "拓扑量子码"
+  - "编码效率"
+  - "容错量子计算"
+  - "三角格子"
 ---
-
 # 颜色码与表面码纠错性能对比（三角格 vs 方格，阈值与编码效率）
 
 **Comparative Analysis of Color Code and Surface Code Error Correction Performance**

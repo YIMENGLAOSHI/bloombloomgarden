@@ -1,3 +1,19 @@
+---
+title: "论文1：量子纠错与容错量子计算研究综述"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "量子纠错"
+  - "容错量子计算"
+  - "表面码"
+  - "稳定子码"
+  - "纠错阈值"
+  - "LDPC量子码"
+  - "魔法态蒸馏"
+  - "逻辑量子比特"
+---
 # 论文1：量子纠错与容错量子计算研究综述
 
 **英文标题**: Review of Quantum Error Correction and Fault-Tolerant Quantum Computing

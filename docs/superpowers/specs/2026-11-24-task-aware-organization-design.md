@@ -53,17 +53,7 @@ interface TaskSpec {
     | "repository_audit"
     | "method_comparison"
     | "external_action"
-    | "custom";
-  domain: string;
-  objective: string;
-  deliverables: string[];
-  dependencies: Array<{ from: string; to: string; kind: "input" | "review" | "approval" }>;
-  evidenceRequirements: Array<"source" | "symbolic" | "numerical" | "experimental" | "lean" | "test">;
-  risk: "low" | "medium" | "high";
-  privacy: "local_only" | "cloud_allowed";
-  budget: { maxModelCalls: number; maxTokens?: number };
-}
-```
+    | "custom";  domain: string;  objective: string;  deliverables: string[];  dependencies: Array<{ from: string; to: string; kind: "input" \| "review" \| "approval" }>;  evidenceRequirements: Array<"source" | "symbolic" | "numerical" | "experimental" | "lean" | "test">;  risk: "low" | "medium" | "high";  privacy: "local_only" | "cloud_allowed";  budget: { maxModelCalls: number; maxTokens?: number };}```
 
 校验规则：目标非空；交付物至少一项；模型调用上限为正整数；高风险任务不得使用 `observe` 作为唯一人工控制；实验结论必须要求 `experimental` 或明确登记为未验证。
 

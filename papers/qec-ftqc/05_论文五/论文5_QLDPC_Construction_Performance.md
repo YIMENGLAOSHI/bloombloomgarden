@@ -1,5 +1,5 @@
 ---
-title_cn: "论文五：量子LDPC码的构造与性能"
+title: "论文五：量子LDPC码的构造与性能"
 title_en: "Construction and Performance of Quantum LDPC Codes: Stabilizer Generator Matrices, Code Rates, and Distances"
 author: "千界花园学术系统 · QEC-FTQC系列"
 affiliation: "千界花园量子信息实验室"
@@ -7,8 +7,17 @@ date: "2026-07-05"
 category: "QEC-FTQC / 量子纠错与容错量子计算"
 series: "QEC-FTQC系列论文（1综述+14论文）"
 paper_no: 5
+version: "v1.0"
+keywords:
+  - "量子LDPC码"
+  - "稳定子码"
+  - "CSS构造"
+  - "超图积码"
+  - "纠错阈值"
+  - "码率-距离权衡"
+  - "稀疏校验矩阵"
+  - "容错量子计算"
 ---
-
 # 论文五：量子LDPC码的构造与性能（稳定子生成矩阵，码率，距离）
 
 **英文标题**: Construction and Performance of Quantum LDPC Codes: Stabilizer Generator Matrices, Code Rates, and Distances

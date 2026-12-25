@@ -1,3 +1,17 @@
+---
+title: "Kitaev 链与二维 p+ip 拓扑超导体中 Majorana 零能模的数值研究"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "拓扑超导体"
+  - "Majorana 零能模"
+  - "Kitaev 链"
+  - "BdG 方程"
+  - "绕数"
+  - "p+ip 配对"
+---
 # Kitaev 链与二维 p+ip 拓扑超导体中 Majorana 零能模的数值研究
 
 **Numerical Study of Majorana Zero Modes in Kitaev Chain and 2D p+ip Topological Superconductors**

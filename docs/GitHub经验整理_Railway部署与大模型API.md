@@ -1,3 +1,15 @@
+---
+title: "GitHub 经验整理 — Railway 部署 + 大模型 API 测试"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Railway Docker 缓存问题"
+  - "问题定位"
+  - "别人遇到的情况"
+  - "解决方案汇总"
+---
 # GitHub 经验整理 — Railway 部署 + 大模型 API 测试
 
 > 2026-05-30 收集，用于千界花园部署修复和 Provider 测试

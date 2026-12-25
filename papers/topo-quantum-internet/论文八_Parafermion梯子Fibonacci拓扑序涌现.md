@@ -1,3 +1,17 @@
+---
+title: "Parafermion 梯子中的 Fibonacci 拓扑序涌现与通用编织"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Fibonacci 任意子"
+  - "parafermion"
+  - "anyon 凝聚"
+  - "通用量子计算"
+  - "黄金比例"
+  - "Z₃ 时钟模型"
+---
 # Parafermion 梯子中的 Fibonacci 拓扑序涌现与通用编织
 
 **摘要**：Ising 型 Majorana 零能模虽然可通过编织实现非阿贝尔统计，但其编织操作仅生成 Clifford 门集合，无法单独实现通用量子计算。本文研究 Z₃ parafermion 梯子模型，通过anyon凝聚机制从 Z₃ 拓扑序中提取出 Fibonacci 任意子——一种具有更大量子维度（d = φ ≈ 1.618，黄金比例）的非阿贝尔任意子。Fibonacci 任意子的编织在 SU(2) 中形成稠密子群，可任意精度逼近所有单量子比特门，从而实现通用拓扑量子计算。我们数值计算了 Fibonacci 任意子的 F-矩阵与 R-矩阵，验证了编织矩阵的本征值为 e^{±4πi/5} 和 e^{±3πi/5}；对比 Ising（Majorana）编织，展示了 Fibonacci 编织的指数收敛门逼近能力。进一步，基于两横档 Z₃ 时钟模型梯子，我们模拟了 anyon 凝聚过程中的能隙关闭与拓扑相变，并讨论了近期实验进展：Xu 等人（2024）在超导处理器上首次实现了 Fibonacci 任意子的非阿贝尔编织，Iqbal 等人（2024–2025）在囚禁离子系统中观测到了 qutrit toric code 与 parafermion 任意子。本研究为从 Majorana 平台向更强大的 Fibonacci 拓扑量子计算平台的过渡提供了理论桥梁。

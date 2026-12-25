@@ -1,3 +1,15 @@
+---
+title: "千界花园 LLM Provider 深度适配优化方案"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Kimi Code 已验证的 5 个核心优化点"
+  - "其他 9 个 Provider 的类比优化"
+  - "OpenAI / Azure"
+  - "Anthropic"
+---
 # 千界花园 LLM Provider 深度适配优化方案
 
 > 类比 Kimi Code API 的深度适配经验，为全部 10 个 Provider 设计统一优化策略

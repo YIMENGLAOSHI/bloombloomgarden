@@ -1,3 +1,19 @@
+---
+title: "从模型物理到材料基因组学：面向容错量子计算的第一性原理拓扑材料设计"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "第一性原理计算"
+  - "瓦尼尔函数"
+  - "交错磁体"
+  - "拓扑超导"
+  - "高通量筛选"
+  - "材料基因组学"
+  - "Majorana 零能模"
+  - "Fu–Kane 拓扑不变量"
+---
 # 从模型物理到材料基因组学：面向容错量子计算的第一性原理拓扑材料设计
 
 > **From Model Physics to Materials Genomics: First-Principles Design of Topological Quantum Materials for Fault-Tolerant Computing**

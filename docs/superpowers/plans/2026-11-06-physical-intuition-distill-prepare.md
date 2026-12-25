@@ -80,14 +80,7 @@ function validateMethodCards(value: unknown): ModelMethodCard[] {
       throw new Error("Method card ids must be unique safe identifiers");
     }
     if (typeof card.ruleText !== "string" || !card.ruleText.trim() || card.ruleText.length > 4000
-      || typeof card.applicability !== "string" || !card.applicability.trim() || card.applicability.length > 2000) {
-      throw new Error("Method card rules and applicability are required and bounded");
-    }
-    ids.add(card.cardId);
-    return { cardId: card.cardId, ruleText: card.ruleText, applicability: card.applicability };
-  });
-}
-```
+      || typeof card.applicability !== "string" || !card.applicability.trim() || card.applicability.length > 2000) {      throw new Error("Method card rules and applicability are required and bounded");    }    ids.add(card.cardId);    return { cardId: card.cardId, ruleText: card.ruleText, applicability: card.applicability };  });}```
 
 Add `methodCards?: ModelMethodCard[]` to `ModelProposalReport`. In `assertModelProposalReport`, call `validateMethodCards(report.methodCards)` only when the property is not `undefined`.
 

@@ -1,3 +1,19 @@
+---
+title: "超导-磁性异质结全景相图：从 0–π 转变到拓扑超导"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "超导-磁性异质结"
+  - "0–π 转变"
+  - "Josephson 二极管效应"
+  - "交错磁体"
+  - "拓扑超导"
+  - "奇频率三重态配对"
+  - "YBCO/LSMO"
+  - "范德瓦尔斯异质结"
+---
 # 超导-磁性异质结全景相图：从 0–π 转变到拓扑超导
 
 > **A Panoramic Phase Diagram of Superconductor-Magnetic Heterostructures: From 0–π Transitions to Topological Superconductivity**
