@@ -9,7 +9,7 @@ scipy>=1.18.1
 matplotlib>=3.7
 requests>=2.28
 PyYAML>=6.0.4
-camb>=1.5
+camb>=2.0.5
 cobaya>=3.6.2
 getdist>=1.5
 
