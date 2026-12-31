@@ -9,8 +9,6 @@
 
 **完整手册：[Kimi 专用无界面研究使用手册](docs/KIMI_HEADLESS_RESEARCH_GUIDE.md)**
 
-![Kimi Agent 生态系统坐标系](docs/agent-ecosystem/3D_Agent_Ecosystem_Coordinate_System.png)
-
 ## 核心边界
 
 - 花园负责研究任务、角色、数据、工作流、证据和审计；
