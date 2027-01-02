@@ -3170,7 +3170,7 @@
       "service": "research",
       "method": "POST",
       "path": "/api/chat/group",
-      "risk": "write",
+      "risk": "dangerous",
       "source": "src/app/api/chat/group/route.ts"
     },
     {

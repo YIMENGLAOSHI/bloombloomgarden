@@ -218,7 +218,7 @@ API 只保存角色、提示词、技能和编排关系，不保存 Kimi Key。�
 
 ### 3.4 风险门与一次性审批
 
-执行门使用目录中由服务端计算的 `risk`，不接受请求方提供的风险级别。`read` 可直接调用；`write` 需要 `confirm: true`（Kimi Agent 还必须由调用方设置 `allowWrites: true`）；`sensitive-read` 需要一次性审批；`dangerous` 同时需要写确认和一次性审批。
+执行门使用目录中由服务端计算的 `risk`，不接受请求方提供的风险级别。`read` 可直接调用；`write` 需要 `confirm: true`（Kimi Agent 还必须由调用方设置 `allowWrites: true`）；`sensitive-read` 需要一次性审批；`dangerous` 同时需要写确认和一次性审批。群组控制面 `POST /api/chat/group` 按 `dangerous` 分类：其请求体中的 `approvalConfirmed: true` 只是下游业务门的确认标记，不能替代代理执行门要求的签名审批。
 
 审批对象包含 `authorizationId`、`approvedBy`、`expiresAt` 和 `signature`，并与精确的 `operationId`、目录风险级别和显式 `requestId` 绑定。签发方使用服务端与可信审批方共享的 `GARDEN_APPROVAL_SECRET` 对以下固定顺序的 JSON 做 HMAC-SHA256，`expiresAt` 必须在未来 15 分钟内：
 

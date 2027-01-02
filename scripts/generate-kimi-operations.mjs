@@ -20,7 +20,8 @@ function walk(directory) {
 function riskFor(method, routePath) {
   const sensitive = /(auth|apikeys?|security|settings|backups|processes|external|chat-accounts|unified-api\/config|\/init\b|sync|execute)/i.test(routePath);
   if (method === "GET") return sensitive ? "sensitive-read" : "read";
-  return method === "DELETE" || sensitive ? "dangerous" : "write";
+  const approvalControlPlane = routePath === "/api/chat/group";
+  return method === "DELETE" || sensitive || approvalControlPlane ? "dangerous" : "write";
 }
 
 function add(service, method, routePath, source) {

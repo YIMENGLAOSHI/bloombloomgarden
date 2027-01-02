@@ -8868,7 +8868,7 @@ x-kimi-operation-catalog:
       service: "research"
       method: "POST"
       path: "/api/chat/group"
-      risk: "write"
+      risk: "dangerous"
       source: "src/app/api/chat/group/route.ts"
     - id: "research:POST:/api/conversations"
       service: "research"
