@@ -29,7 +29,7 @@ const TOOLS = [
     type: "function",
     function: {
       name: "garden_invoke",
-      description: "Invoke one exact operation returned by garden_catalog. Non-GET requires both caller allowWrites and confirm=true.",
+      description: "Invoke one exact operation returned by garden_catalog. Writes require caller allowWrites and confirm=true; sensitive-read and dangerous operations also require a valid one-time approval supplied by the caller.",
       parameters: {
         type: "object",
         properties: {
@@ -39,6 +39,18 @@ const TOOLS = [
           query: { type: "object" },
           body: {},
           confirm: { type: "boolean" },
+          requestId: { type: "string", pattern: "^[A-Za-z0-9._:-]{1,100}$" },
+          approval: {
+            type: "object",
+            properties: {
+              authorizationId: { type: "string", pattern: "^[A-Za-z0-9._:-]{1,128}$" },
+              approvedBy: { type: "string", minLength: 1, maxLength: 200 },
+              expiresAt: { type: "string", format: "date-time" },
+              signature: { type: "string", pattern: "^[0-9a-fA-F]{64}$" },
+            },
+            required: ["authorizationId", "approvedBy", "expiresAt", "signature"],
+            additionalProperties: false,
+          },
         },
         required: ["service", "method", "path"],
         additionalProperties: false,

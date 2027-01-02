@@ -65,6 +65,7 @@ npm --prefix backend ci
 | `GARDEN_BACKEND_URL` | Express 后端地址，默认 `http://127.0.0.1:3001` | 可以记录为非敏感配置 |
 | `TOE_SYLVA_PATH` | 本地 Lean 源目录 | 非敏感，但不要嵌入个人绝对路径到代码 |
 | `GARDEN_AUDIT_DIR` | 操作审计目录 | 可配置为私有目录，不写请求正文 |
+| `GARDEN_APPROVAL_SECRET` | 高风险操作一次性审批签名密钥，至少 32 字节 | 否；只交给服务端和可信审批签发方 |
 
 生成独立 Agent 凭据：
 
@@ -164,7 +165,7 @@ $headers = @{ Authorization = "Bearer $env:GARDEN_AGENT_TOKEN" }
 Invoke-RestMethod -Uri "http://localhost:7100/api/kimi-control" -Headers $headers
 ```
 
-当前由真实源码生成 **439 个操作**，覆盖根研究 API 和 38 个后端路由模块。该数量只表示已发现并登记的路由，不表示全部完成端到端实测。
+当前由真实源码生成 **463 个操作**，覆盖根研究 API 和 38 个后端路由模块。该数量只表示已发现并登记的路由，不表示全部完成端到端实测。
 
 可以按服务、方法或路径过滤：
 
@@ -173,6 +174,8 @@ Invoke-RestMethod -Uri "http://localhost:7100/api/kimi-control?service=research&
 ```
 
 返回的每项包含 `service`、`method`、`path`、`risk` 和 `source`。`backend` 请求转发到 `GARDEN_BACKEND_URL`，`research` 请求转发到当前研究服务或 `GARDEN_RESEARCH_URL`。
+
+操作目录 JSON 和 `openapi.yaml` 中的 `x-kimi-operation-catalog` 均由同一个源码扫描器生成。CI 先校验两个已提交产物是最新的，再运行单元测试；本地 `npm test` 会先生成目录，再执行测试。
 
 ### 3.2 调用只读操作
 
@@ -213,7 +216,34 @@ Invoke-RestMethod -Uri "http://localhost:7100/api/kimi-control" -Method Post -He
 
 API 只保存角色、提示词、技能和编排关系，不保存 Kimi Key。创建档案不代表已完成任何模型调用或证明。
 
-### 3.4 让 Kimi 自主发现并调用功能
+### 3.4 风险门与一次性审批
+
+执行门使用目录中由服务端计算的 `risk`，不接受请求方提供的风险级别。`read` 可直接调用；`write` 需要 `confirm: true`（Kimi Agent 还必须由调用方设置 `allowWrites: true`）；`sensitive-read` 需要一次性审批；`dangerous` 同时需要写确认和一次性审批。群组控制面 `POST /api/chat/group` 按 `dangerous` 分类：其请求体中的 `approvalConfirmed: true` 只是下游业务门的确认标记，不能替代代理执行门要求的签名审批。
+
+审批对象包含 `authorizationId`、`approvedBy`、`expiresAt` 和 `signature`，并与精确的 `operationId`、目录风险级别和显式 `requestId` 绑定。签发方使用服务端与可信审批方共享的 `GARDEN_APPROVAL_SECRET` 对以下固定顺序的 JSON 做 HMAC-SHA256，`expiresAt` 必须在未来 15 分钟内：
+
+```js
+import { createHash, createHmac } from "node:crypto";
+
+const canonicalize = value => Array.isArray(value)
+  ? value.map(canonicalize)
+  : value && typeof value === "object"
+  ? Object.fromEntries(Object.keys(value).sort().map(key => [key, canonicalize(value[key])]))
+  : value;
+const requestDigest = createHash("sha256")
+  .update(JSON.stringify(canonicalize({ method, path, query: query ?? {}, body: body ?? null })))
+  .digest("hex");
+const payload = JSON.stringify({
+  authorizationId, approvedBy, operationId, riskLevel, requestId, requestDigest, expiresAt
+});
+const signature = createHmac("sha256", process.env.GARDEN_APPROVAL_SECRET)
+  .update(payload)
+  .digest("hex");
+```
+
+签名绑定规范化后的 HTTP 方法、具体路径、查询和正文；任一内容变化都需要重新审批。`authorizationId` 必须唯一；服务端在审计目录的 `approvals/` 子目录以原子方式记录已消费 ID，拒绝重放。审计行包含请求 ID、风险级别、审批主体、授权 ID、消费状态和结果，不包含签名、密钥或请求正文。不要将签名密钥交给 Kimi、浏览器或普通 Agent 客户端。
+
+### 3.5 让 Kimi 自主发现并调用功能
 
 `/api/kimi-agent` 提供两个元工具：
 
