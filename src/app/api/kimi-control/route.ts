@@ -32,7 +32,9 @@ export async function GET(request: Request) {
     count: operations.length,
     operations,
     usage: {
-      writeConfirmation: "Every non-GET operation requires confirm: true",
+      writeConfirmation: "Operations with risk=write or risk=dangerous require confirm: true",
+      callerWritePermission: "Kimi-agent writes also require caller allowWrites: true",
+      oneTimeApproval: "Operations with risk=sensitive-read or risk=dangerous require a signed, one-time approval bound to requestId and the exact request",
       example: {
         service: "research",
         method: "GET",

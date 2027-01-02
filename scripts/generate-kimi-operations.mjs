@@ -4,7 +4,9 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outputPath = path.join(root, "src", "lib", "generated", "kimi-operations.json");
-const methods = ["GET", "POST", "PUT", "PATCH", "DELETE"];
+const openApiPath = path.join(root, "openapi.yaml");
+const generatedOpenApiStart = "# BEGIN GENERATED KIMI OPERATION CATALOG";
+const generatedOpenApiEnd = "# END GENERATED KIMI OPERATION CATALOG";
 const operations = [];
 const seen = new Set();
 
@@ -95,14 +97,39 @@ const document = {
   operations,
 };
 const serialized = `${JSON.stringify(document, null, 2)}\n`;
+const openApi = fs.readFileSync(openApiPath, "utf-8").replace(/\r\n/g, "\n");
+const generatedSection = [
+  generatedOpenApiStart,
+  "x-kimi-operation-catalog:",
+  "  schemaVersion: 1",
+  "  services:",
+  `    research: ${JSON.stringify(document.services.research)}`,
+  `    backend: ${JSON.stringify(document.services.backend)}`,
+  "  operations:",
+  ...operations.flatMap((operation) => [
+    `    - id: ${JSON.stringify(operation.id)}`,
+    `      service: ${JSON.stringify(operation.service)}`,
+    `      method: ${JSON.stringify(operation.method)}`,
+    `      path: ${JSON.stringify(operation.path)}`,
+    `      risk: ${JSON.stringify(operation.risk)}`,
+    `      source: ${JSON.stringify(operation.source)}`,
+  ]),
+  generatedOpenApiEnd,
+].join("\n");
+const sectionStart = openApi.indexOf(generatedOpenApiStart);
+const baseOpenApi = sectionStart === -1
+  ? openApi.trimEnd()
+  : openApi.slice(0, sectionStart).trimEnd();
+const openApiSerialized = `${baseOpenApi}\n\n${generatedSection}\n`;
 if (process.argv.includes("--check")) {
   const existing = fs.existsSync(outputPath) ? fs.readFileSync(outputPath, "utf-8") : "";
-  if (existing !== serialized) {
-    console.error("Kimi operation catalog is stale; run node scripts/generate-kimi-operations.mjs");
+  if (existing !== serialized || openApi !== openApiSerialized) {
+    console.error("Generated Kimi operation catalog or OpenAPI inventory is stale; run node scripts/generate-kimi-operations.mjs");
     process.exit(1);
   }
 } else {
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
   fs.writeFileSync(outputPath, serialized, "utf-8");
+  fs.writeFileSync(openApiPath, openApiSerialized, "utf-8");
 }
 console.log(`Kimi catalog: ${operations.length} operations (${mountedRouters} backend routers)`);

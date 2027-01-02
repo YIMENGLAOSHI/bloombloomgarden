@@ -24,6 +24,14 @@ export interface OperationRequest {
   body?: unknown;
   confirm?: boolean;
   requestId?: string;
+  approval?: OperationApproval;
+}
+
+export interface OperationApproval {
+  authorizationId: string;
+  approvedBy: string;
+  expiresAt: string;
+  signature: string;
 }
 
 export interface OperationResult {
@@ -92,13 +100,59 @@ export function redactSensitive(value: unknown): unknown {
 }
 
 function audit(entry: Record<string, unknown>): void {
-  const directory = process.env.GARDEN_AUDIT_DIR || path.resolve("data", "kimi-control");
+  const directory = auditDirectory();
   fs.mkdirSync(directory, { recursive: true });
   fs.appendFileSync(
     path.join(directory, "audit.jsonl"),
     `${JSON.stringify({ timestamp: new Date().toISOString(), ...entry })}\n`,
     "utf-8",
   );
+}
+
+function auditDirectory(): string {
+  return process.env.GARDEN_AUDIT_DIR || path.resolve("data", "kimi-control");
+}
+
+function approvalPayload(
+  approval: Pick<OperationApproval, "authorizationId" | "approvedBy" | "expiresAt">,
+  operationId: string,
+  riskLevel: OperationRisk,
+  requestId: string,
+  requestDigest: string,
+): string {
+  return JSON.stringify({
+    authorizationId: approval.authorizationId,
+    approvedBy: approval.approvedBy,
+    operationId,
+    riskLevel,
+    requestId,
+    requestDigest,
+    expiresAt: approval.expiresAt,
+  });
+}
+
+function canonicalize(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(canonicalize);
+  if (value && typeof value === "object") {
+    return Object.fromEntries(
+      Object.keys(value).sort().map((key) => [key, canonicalize((value as Record<string, unknown>)[key])]),
+    );
+  }
+  return value;
+}
+
+function consumeOneTimeAuthorization(authorizationId: string): void {
+  const directory = path.join(auditDirectory(), "approvals");
+  fs.mkdirSync(directory, { recursive: true });
+  const file = path.join(directory, `${crypto.createHash("sha256").update(authorizationId).digest("hex")}.used`);
+  try {
+    fs.writeFileSync(file, new Date().toISOString(), { flag: "wx", mode: 0o600 });
+  } catch (error) {
+    if (error instanceof Error && "code" in error && error.code === "EEXIST") {
+      throw new ControlError(409, "One-time approval has already been used");
+    }
+    throw error;
+  }
 }
 
 function errorDetail(error: unknown): string {
@@ -130,18 +184,86 @@ export async function executeOperation(
   options: { researchOrigin: string; fetchImpl?: typeof fetch },
 ): Promise<OperationResult> {
   const started = Date.now();
-  const requestId = input.requestId?.slice(0, 100) || crypto.randomUUID();
+  const suppliedRequestId = input.requestId;
+  const requestId = typeof suppliedRequestId === "string" && suppliedRequestId.trim()
+    ? suppliedRequestId.trim()
+    : crypto.randomUUID();
   let operationId = "unregistered";
   let pathname = "invalid";
+  let riskLevel: OperationRisk | null = null;
+  let approvedBy: string | null = null;
+  let authorizationId: string | null = null;
+  let oneTimeApprovalConsumed = false;
+  let approvalState: "not-required" | "pending" | "approved" | "rejected" | "replayed" = "not-required";
+  let requiresApproval = false;
   try {
+    if (suppliedRequestId !== undefined &&
+      (typeof suppliedRequestId !== "string" || !/^[A-Za-z0-9._:-]{1,100}$/.test(suppliedRequestId.trim()))) {
+      throw new ControlError(400, "Invalid request ID");
+    }
     pathname = normalizePath(input.path);
     const operation = findOperation({ service: input.service, method: input.method, path: pathname });
     if (!operation) {
       throw new ControlError(404, "Operation is not present in the generated allowlist");
     }
     operationId = operation.id;
-    if (input.method !== "GET" && input.confirm !== true) {
+    riskLevel = operation.risk;
+    requiresApproval = riskLevel === "sensitive-read" || riskLevel === "dangerous";
+    if (requiresApproval) {
+      approvalState = "pending";
+      if (input.approval && typeof input.approval.approvedBy === "string" && input.approval.approvedBy.length <= 200) {
+        approvedBy = input.approval.approvedBy.trim() || null;
+      }
+      if (input.approval && typeof input.approval.authorizationId === "string" && input.approval.authorizationId.length <= 128) {
+        authorizationId = input.approval.authorizationId;
+      }
+    }
+    if ((riskLevel === "write" || riskLevel === "dangerous") && input.confirm !== true) {
       throw new ControlError(412, "Write operation requires explicit confirm: true");
+    }
+    if (requiresApproval) {
+      const approval = input.approval;
+      const secret = process.env.GARDEN_APPROVAL_SECRET;
+      const expiresAt = approval && typeof approval.expiresAt === "string" ? Date.parse(approval.expiresAt) : Number.NaN;
+      if (!approval || typeof approval !== "object" ||
+        typeof approval.authorizationId !== "string" ||
+        !/^[A-Za-z0-9._:-]{1,128}$/.test(approval.authorizationId) ||
+        typeof approval.approvedBy !== "string" ||
+        !approval.approvedBy.trim() || approval.approvedBy !== approval.approvedBy.trim() ||
+        approval.approvedBy.length > 200 ||
+        typeof approval.expiresAt !== "string" ||
+        typeof approval.signature !== "string" ||
+        !/^[0-9a-f]{64}$/i.test(approval.signature) ||
+        !Number.isFinite(expiresAt) ||
+        expiresAt <= Date.now() ||
+        expiresAt > Date.now() + 15 * 60 * 1000) {
+        approvalState = "rejected";
+        throw new ControlError(403, `A valid one-time approval is required for ${riskLevel} operations`);
+      }
+      if (!requestId || suppliedRequestId === undefined) {
+        approvalState = "rejected";
+        throw new ControlError(400, "Approved operations require an explicit request ID");
+      }
+      if (!secret || Buffer.byteLength(secret) < 32) {
+        approvalState = "rejected";
+        throw new ControlError(503, "GARDEN_APPROVAL_SECRET must contain at least 32 bytes");
+      }
+      const requestDigest = crypto.createHash("sha256")
+        .update(JSON.stringify(canonicalize({
+          method: input.method,
+          path: pathname,
+          query: input.query || {},
+          body: input.body ?? null,
+        })))
+        .digest("hex");
+      const expected = crypto.createHmac("sha256", secret)
+        .update(approvalPayload(approval, operationId, riskLevel, requestId, requestDigest))
+        .digest();
+      const supplied = Buffer.from(approval.signature, "hex");
+      if (supplied.length !== expected.length || !crypto.timingSafeEqual(supplied, expected)) {
+        approvalState = "rejected";
+        throw new ControlError(403, "One-time approval signature does not match this operation");
+      }
     }
 
     const origin = operation.service === "backend"
@@ -160,6 +282,16 @@ export async function executeOperation(
       throw new ControlError(413, "Operation body exceeds the 2 MiB limit");
     }
     const fetchImpl = options.fetchImpl || fetch;
+    if (requiresApproval && authorizationId) {
+      try {
+        consumeOneTimeAuthorization(authorizationId);
+        oneTimeApprovalConsumed = true;
+        approvalState = "approved";
+      } catch (error) {
+        if (error instanceof ControlError && error.status === 409) approvalState = "replayed";
+        throw error;
+      }
+    }
     const response = await fetchImpl(url, {
       method: input.method,
       headers: {
@@ -188,7 +320,17 @@ export async function executeOperation(
       data,
       durationMs: Date.now() - started,
     };
-    audit({ requestId, operationId, status: response.status, durationMs: result.durationMs });
+    audit({
+      requestId,
+      operationId,
+      riskLevel,
+      approvedBy,
+      authorizationId,
+      oneTimeApprovalConsumed,
+      approvalState,
+      status: response.status,
+      durationMs: result.durationMs,
+    });
     return result;
   } catch (error) {
     const detail = errorDetail(error);
@@ -197,6 +339,11 @@ export async function executeOperation(
       operationId,
       path: pathname,
       method: input.method,
+      riskLevel,
+      approvedBy,
+      authorizationId,
+      oneTimeApprovalConsumed,
+      approvalState,
       status: error instanceof ControlError ? error.status : 500,
       error: detail,
     });

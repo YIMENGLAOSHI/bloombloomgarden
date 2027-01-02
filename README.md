@@ -40,14 +40,14 @@ npm run dev -- --port 7100
 
 ## Kimi 控制入口
 
-`GET /api/kimi-control` 返回由真实源码生成的操作目录；`POST /api/kimi-control` 调用目录中的真实功能。所有非 GET 操作必须显式 `confirm: true`，敏感字段会被脱敏，审计不记录请求正文。
+`GET /api/kimi-control` 返回由真实源码生成的操作目录；同一目录也生成到 `openapi.yaml` 的 `x-kimi-operation-catalog` 扩展。执行门按服务端风险级别区分普通读取、敏感读取、写入和危险操作；写入需要 `confirm: true`，敏感读取与危险操作还需要绑定一次性审批。审计记录审批主体、风险级别、授权消费状态和请求 ID，不记录签名或请求正文。
 
 ```powershell
 $headers = @{ Authorization = "Bearer $env:GARDEN_AGENT_TOKEN" }
 Invoke-RestMethod -Uri "http://localhost:7100/api/kimi-control" -Headers $headers
 ```
 
-`POST /api/kimi-agent` 允许 Kimi 通过 `garden_catalog` 和 `garden_invoke` 两个元工具发现并调用功能。默认 `allowWrites=false`，模型不能自行提升写权限。
+`POST /api/kimi-agent` 允许 Kimi 通过 `garden_catalog` 和 `garden_invoke` 两个元工具发现并调用功能。默认 `allowWrites=false`，模型不能自行提升写权限。高风险审批使用 `GARDEN_APPROVAL_SECRET` 签名，密钥只应配置在服务端和可信审批签发方。
 
 ## Kimi 集群
 
